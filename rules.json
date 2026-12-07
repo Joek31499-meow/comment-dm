@@ -1,0 +1,23 @@
+{
+ "posts_to_watch": 15,
+ "max_dms_per_run": 25,
+ "public_replies": [
+  "Just sent you a DM!",
+  "Check your DMs, just messaged you.",
+  "Sent! Take a look at your messages."
+ ],
+ "rules": [
+  {
+   "keywords": ["WALKTHROUGH"],
+   "dm": "Hey, it's Joe! Thanks for commenting WALKTHROUGH. Want me to send over how a Pre-List Walkthrough works?"
+  },
+  {
+   "keywords": ["EXPIRED"],
+   "dm": "Hey, it's Joe! Thanks for commenting EXPIRED. What's the address of the home that came off the market? I'll tell you what I'd change."
+  },
+  {
+   "keywords": ["PRICE"],
+   "dm": "Hey, it's Joe! Thanks for commenting PRICE. What's the address of the home you'd like priced?"
+  }
+ ]
+}
